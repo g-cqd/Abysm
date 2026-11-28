@@ -1,12 +1,12 @@
 {
-  "originHash" : "3652a395e67422539d53b1762f02f459a7507a96bd36b844cdc137d490507b75",
+  "originHash" : "050e1d66064b43457d3a433e722d4f78dae2257da729a714890b89a8b769b14f",
   "pins" : [
     {
       "identity" : "aemi",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Aemi-Studio/aemi.git",
       "state" : {
-        "revision" : "8633e6352822d15fc11e46b69da6a76adee72f31"
+        "revision" : "7aca98cb8cccc833cbfd19f0fee50d29c69df163"
       }
     },
     {
