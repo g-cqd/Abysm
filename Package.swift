@@ -22,8 +22,8 @@ let package = Package(
     ],
     dependencies: [
         .package(
-            url: "https://github.com/Aemi-Studio/aemi.git",
-            revision: "7aca98cb8cccc833cbfd19f0fee50d29c69df163"
+            url: "https://github.com/g-cqd/Obfuscation.git",
+            revision: "753af44cd26fa07dfc83f2dfa781fb0ad2fd07f7"
         )
     ],
     targets: [
@@ -32,7 +32,7 @@ let package = Package(
             name: "Abysm",
             dependencies: [
                 "CAbysm",
-                .product(name: "InternedStrings", package: "aemi")
+                .product(name: "Obfuscation", package: "Obfuscation")
             ],
             swiftSettings: strictSettings
         ),
