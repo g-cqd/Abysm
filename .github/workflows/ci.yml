@@ -17,7 +17,7 @@ permissions:
 jobs:
   ci:
     name: Checks
-    uses: g-cqd/swift-ci/.github/workflows/swift-ci.yml@dd7a22d4eb7dd8037e6737b7ca2d7c9fc5f1d3a4 # swift-ci dd7a22d
+    uses: g-cqd/swift-ci/.github/workflows/swift-ci.yml@3d64d23562d51612841c2e8815a6085b02058e04 # swift-ci 3d64d23
     permissions:
       contents: read
       actions: write # a save prunes the caches it replaces
@@ -41,7 +41,7 @@ jobs:
           REQUESTED_RUNTIME: ${{ matrix.runtime }}
         run: python3 .github/scripts/select-simulator.py
       - name: Setup · Install Swift 6.4.1
-        uses: g-cqd/swift-ci/setup-swift@dd7a22d4eb7dd8037e6737b7ca2d7c9fc5f1d3a4 # swift-ci dd7a22d
+        uses: g-cqd/swift-ci/setup-swift@3d64d23562d51612841c2e8815a6085b02058e04 # swift-ci 3d64d23
         with:
           swift-version: '6.4.1'
       - name: Setup · Identify Swift Toolchain
@@ -77,7 +77,7 @@ jobs:
 
   scan:
     name: Code Scanning
-    uses: g-cqd/swift-ci/.github/workflows/code-scanning.yml@dd7a22d4eb7dd8037e6737b7ca2d7c9fc5f1d3a4 # swift-ci dd7a22d
+    uses: g-cqd/swift-ci/.github/workflows/code-scanning.yml@3d64d23562d51612841c2e8815a6085b02058e04 # swift-ci 3d64d23
     permissions:
       contents: read
       security-events: write
