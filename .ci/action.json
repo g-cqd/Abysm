@@ -1,5 +1,21 @@
 {
-  "project": { "linux": false },
-  "checks": { "macos-address": ["push", "pull-request", "merge-queue", "tag", "dispatch", "nightly"] },
-  "quality": { "discipline": {} }
+  "project": {
+    "linux": false
+  },
+  "checks": {
+    "macos-address": [
+      "push",
+      "pull-request",
+      "merge-queue",
+      "tag",
+      "dispatch",
+      "nightly"
+    ]
+  },
+  "quality": {
+    "discipline": {},
+    "hygiene": {
+      "adr": true
+    }
+  }
 }
