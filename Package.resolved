@@ -1,12 +1,12 @@
 {
-  "originHash" : "077c91936f808ae31e679b989936eee4a8160de37a328307901fa60bef7e6ab5",
+  "originHash" : "1a7a1042c783dac6fd680a8e0a96abae9a367b02f090afc41922b8f81fe611de",
   "pins" : [
     {
       "identity" : "obfuscation",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/g-cqd/Obfuscation.git",
       "state" : {
-        "revision" : "99b21d02fefd651485d89117e9a52e840a05e05d"
+        "revision" : "cae0d1dffde321b945399930abf1e748b86e3780"
       }
     },
     {
