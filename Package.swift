@@ -23,7 +23,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/g-cqd/Obfuscation.git",
-            revision: "cae0d1dffde321b945399930abf1e748b86e3780"
+            revision: "2e3cc5193d48b2c526ca6d586f9d41e15b702302"
         )
     ],
     targets: [
