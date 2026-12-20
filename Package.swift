@@ -16,7 +16,7 @@ if Context.environment["ABYSM_WERROR"] != nil {
 
 let package = Package(
     name: "Abysm",
-    platforms: [.iOS(.v18), .macOS(.v15)],
+    platforms: [.macOS(.v15), .iOS(.v18), .tvOS(.v18), .watchOS(.v11), .visionOS(.v2)],
     products: [
         .library(name: "Abysm", targets: ["Abysm"])
     ],
